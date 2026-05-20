@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">K234112EApp</string>
+    <string name="str_welcome">Welcome to K234112E</string>
+    <string name="str_say_hello">HELLO K234112E</string>
+    <string name="str_clickme_to_say_hello">Say hello</string>
+    <string name="str_mc">MC</string>
+    <string name="str_mr">MR</string>
+    <string name="str_mplus">M+</string>
+    <string name="str_mminus">M-</string>
+    <string name="str_ms">MS</string>
+    <string name="str_m">M</string>
+    <string name="open_calculator_app">Open Calculator App</string>
+    <string name="str_save_login">str_save_login</string>
+    <string name="str_login_title">Đăng nhập</string>
+    <string name="str_welcome_back">Chào mừng trở lại</string>
+    <string name="str_username">Tên đăng nhập</string>
+    <string name="str_password">Mật khẩu</string>
+    <string name="str_hint_username">Nhập tên đăng nhập</string>
+    <string name="str_hint_password">Nhập mật khẩu</string>
+    <string name="str_forgot_password">Quên mật khẩu?</string>
+    <string name="str_login_button">Đăng nhập</string>
+    <string name="str_no_account">Chưa có tài khoản?</string>
+    <string name="str_register">Đăng ký ngay</string>
+    <string name="str_login_role">str_login_role</string>
+    <string name="str_role_admin">str_role_admin</string>
+    <string name="str_employee_role">str_employee_role</string>
+    <string name="str_employee_name">Employee Name</string>
+</resources>

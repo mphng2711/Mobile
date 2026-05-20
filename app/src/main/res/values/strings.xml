@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">K234112EApp</string>
+    <string name="str_welcome">Welcome to K234112E</string>
+    <string name="str_say_hello">HELLO K234112E</string>
+    <string name="str_clickme_to_say_hello">Say hello</string>
+    <string name="str_mc">MC</string>
+    <string name="str_mr">MR</string>
+    <string name="str_mplus">M+</string>
+    <string name="str_mminus">M-</string>
+    <string name="str_ms">MS</string>
+    <string name="str_m">M</string>
+    <string name="open_calculator_app">Open Calculator App</string>
+    <string name="str_save_login">str_save_login</string>
+    <string name="str_login_title">Đăng nhập</string>
+    <string name="str_welcome_back">Chào mừng trở lại</string>
+    <string name="str_username">Tên đăng nhập</string>
+    <string name="str_password">Mật khẩu</string>
+    <string name="str_hint_username">Nhập tên đăng nhập</string>
+    <string name="str_hint_password">Nhập mật khẩu</string>
+    <string name="str_forgot_password">Quên mật khẩu?</string>
+    <string name="str_login_button">Đăng nhập</string>
+    <string name="str_no_account">Chưa có tài khoản?</string>
+    <string name="str_register">Đăng ký ngay</string>
+    <string name="str_login_role">str_login_role</string>
+    <string name="str_role_admin">str_role_admin</string>
+    <string name="str_employee_role">str_employee_role</string>
+    <string name="str_save">str_save</string>
+    <string name="str_delete">str_delete</string>
+    <string name="str_exit">str_exit</string>
+    <string name="str_employee_ID">Employee ID</string>
+    <string name="str_employee_name">Employee Name</string>
+    <string name="str_phone_number">Phone Number\n</string>
+    <string name="str_confirm_exit">Are you sure you want to exit?\n</string>
+    <string name="str_department">Department</string>
+    <string name="str_list_employee">List Employee\n</string>
+    <string name="str_birth_place">Birth Place</string>
+    <string-array name="array_birthplace">
+        <item>An Giang</item>
+        <item>Bà Rịa - Vũng Tàu</item>
+        <item>Bắc Giang</item>
+        <item>Bắc Kạn</item>
+        <item>Bạc Liêu</item>
+        <item>Bắc Ninh</item>
+        <item>Bến Tre</item>
+        <item>Bình Định</item>
+        <item>Bình Dương</item>
+        <item>Bình Phước</item>
+        <item>Bình Thuận</item>
+        <item>Cà Mau</item>
+        <item>Cần Thơ</item>
+        <item>Cao Bằng</item>
+        <item>Đà Nẵng</item>
+        <item>Đắk Lắk</item>
+        <item>Đắk Nông</item>
+        <item>Điện Biên</item>
+        <item>Đồng Nai</item>
+        <item>Đồng Tháp</item>
+        <item>Gia Lai</item>
+        <item>Hà Giang</item>
+        <item>Hà Nam</item>
+        <item>Hà Nội</item>
+        <item>Hà Tĩnh</item>
+        <item>Hải Dương</item>
+        <item>Hải Phòng</item>
+        <item>Hậu Giang</item>
+        <item>Hòa Bình</item>
+        <item>Hưng Yên</item>
+        <item>Khánh Hòa</item>
+        <item>Kiên Giang</item>
+        <item>Kon Tum</item>
+        <item>Lai Châu</item>
+        <item>Lâm Đồng</item>
+        <item>Lạng Sơn</item>
+        <item>Lào Cai</item>
+        <item>Long An</item>
+        <item>Nam Định</item>
+        <item>Nghệ An</item>
+        <item>Ninh Bình</item>
+        <item>Ninh Thuận</item>
+        <item>Phú Thọ</item>
+        <item>Phú Yên</item>
+        <item>Quảng Bình</item>
+        <item>Quảng Nam</item>
+        <item>Quảng Ngãi</item>
+        <item>Quảng Ninh</item>
+        <item>Quảng Trị</item>
+        <item>Sóc Trăng</item>
+        <item>Sơn La</item>
+        <item>Tây Ninh</item>
+        <item>Thái Bình</item>
+        <item>Thái Nguyên</item>
+        <item>Thanh Hóa</item>
+        <item>Thừa Thiên Huế</item>
+        <item>Tiền Giang</item>
+        <item>TP. Hồ Chí Minh</item>
+        <item>Trà Vinh</item>
+        <item>Tuyên Quang</item>
+        <item>Vĩnh Long</item>
+        <item>Vĩnh Phúc</item>
+        <item>Yên Bái</item>
+    </string-array>
+
+</resources>
