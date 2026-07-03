@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="array_birthplace">
+        <item>Hà Nội</item>
+        <item>Hồ Chí Minh</item>
+        <item>Đà Nẵng</item>
+        <item>Cần Thơ</item>
+        <item>Hải Phòng</item>
+        <item>An Giang</item>
+        <item>Bình Dương</item>
+        <item>Đồng Nai</item>
+        <item>Khánh Hòa</item>
+        <item>Nghệ An</item>
+    </string-array>
+</resources>

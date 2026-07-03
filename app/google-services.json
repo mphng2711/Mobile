@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887959464624",
+    "project_id": "mphuong-app",
+    "storage_bucket": "mphuong-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887959464624:android:6f268bc52961e94ef6a975",
+        "android_client_info": {
+          "package_name": "com.example.mphuongapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChOuNP7lt00pgXhQ4SUntOzPPUINJDmos"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

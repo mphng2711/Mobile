@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390">
+<title>PurePaw — Product Detail</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; min-height: 844px; background: white; font-family: 'Roboto', sans-serif; color: #1C1C1C; }
+  .topbar { padding: 14px 20px; display: flex; align-items: center; gap: 12px; border-bottom: 0.5px solid #f0f0f0; }
+  .topbar-title { font-size: 15px; font-weight: 700; flex: 1; }
+  .product-image { background: #FFF9F0; height: 260px; display: flex; align-items: center; justify-content: center; flex-direction: column; gap: 16px; }
+  .dots { display: flex; gap: 8px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .info { padding: 20px; }
+  .info-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 8px; }
+  .product-name { font-size: 18px; font-weight: 700; line-height: 1.35; flex: 1; margin-right: 12px; }
+  .price-block { text-align: right; }
+  .price-main { font-size: 20px; font-weight: 700; color: #FFB606; }
+  .price-old { font-size: 13px; color: #ccc; text-decoration: line-through; }
+  .discount-badge { background: #FFB606; color: #1C1C1C; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 8px; display: inline-block; margin-top: 3px; }
+  .rating-row { display: flex; align-items: center; gap: 6px; margin-bottom: 16px; }
+  .stars { display: flex; gap: 2px; }
+  .rating-text { font-size: 12px; color: #999; }
+  .section-label { font-size: 13px; font-weight: 700; margin-bottom: 10px; }
+  .size-row { display: flex; gap: 8px; margin-bottom: 18px; }
+  .size-chip { padding: 7px 16px; border-radius: 10px; font-size: 13px; font-weight: 500; cursor: pointer; }
+  .size-on { border: 2px solid #FFB606; color: #FFB606; background: rgba(255,182,6,0.08); }
+  .size-off { border: 0.5px solid #e0e0e0; color: #666; }
+  .desc { font-size: 13px; color: #666; line-height: 1.7; margin-bottom: 18px; }
+  .qty-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; padding: 14px 16px; background: #FFF9F0; border-radius: 14px; }
+  .qty-label { font-size: 13px; font-weight: 700; }
+  .qty-ctrl { display: flex; align-items: center; gap: 16px; }
+  .qty-btn { width: 32px; height: 32px; border-radius: 50%; background: white; border: 0.5px solid #e0e0e0; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+  .qty-num { font-size: 16px; font-weight: 700; }
+  .btn-row { display: flex; gap: 12px; padding: 0 20px 30px; }
+  .btn-outline { flex: 1; border: 2px solid #FFB606; border-radius: 26px; padding: 14px; text-align: center; font-size: 14px; font-weight: 700; color: #FFB606; }
+  .btn-fill { flex: 1; background: #FFB606; border-radius: 26px; padding: 14px; text-align: center; font-size: 14px; font-weight: 700; color: #1C1C1C; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <i class="ti ti-arrow-left" style="font-size:22px;"></i>
+  <div class="topbar-title">Chi tiết sản phẩm</div>
+  <i class="ti ti-heart" style="font-size:22px; color:#ccc;"></i>
+  <i class="ti ti-share" style="font-size:22px; color:#ccc;"></i>
+</div>
+
+<div class="product-image">
+  <i class="ti ti-bone" style="font-size:100px; color:#FFB606;"></i>
+  <div class="dots">
+    <div class="dot" style="background:#FFB606;"></div>
+    <div class="dot" style="background:#e0e0e0;"></div>
+    <div class="dot" style="background:#e0e0e0;"></div>
+  </div>
+</div>
+
+<div class="info">
+  <div class="info-top">
+    <div class="product-name">Thức ăn Royal Canin<br>cho chó giống nhỏ</div>
+    <div class="price-block">
+      <div class="price-main">250.000đ</div>
+      <div class="price-old">320.000đ</div>
+      <div class="discount-badge">-22%</div>
+    </div>
+  </div>
+
+  <div class="rating-row">
+    <div class="stars">
+      <i class="ti ti-star" style="font-size:14px; color:#FFB606;"></i>
+      <i class="ti ti-star" style="font-size:14px; color:#FFB606;"></i>
+      <i class="ti ti-star" style="font-size:14px; color:#FFB606;"></i>
+      <i class="ti ti-star" style="font-size:14px; color:#FFB606;"></i>
+      <i class="ti ti-star-half" style="font-size:14px; color:#FFB606;"></i>
+    </div>
+    <span class="rating-text">4.5 · 128 đánh giá</span>
+    <span style="font-size:12px; color:#FFB606; margin-left:auto;">Xem tất cả</span>
+  </div>
+
+  <div class="section-label">Khối lượng</div>
+  <div class="size-row">
+    <div class="size-chip size-on">1kg</div>
+    <div class="size-chip size-off">2kg</div>
+    <div class="size-chip size-off">4kg</div>
+    <div class="size-chip size-off">10kg</div>
+  </div>
+
+  <div class="desc">
+    Thức ăn hạt khô cao cấp dành riêng cho chó giống nhỏ dưới 10kg. Giàu protein, giúp duy trì cơ bắp khoẻ mạnh và lông bóng mượt. Được kiểm soát chất lượng theo tiêu chuẩn châu Âu.
+  </div>
+
+  <div class="qty-row">
+    <div class="qty-label">Số lượng</div>
+    <div class="qty-ctrl">
+      <div class="qty-btn"><i class="ti ti-minus" style="font-size:16px;"></i></div>
+      <div class="qty-num">1</div>
+      <div class="qty-btn"><i class="ti ti-plus" style="font-size:16px;"></i></div>
+    </div>
+  </div>
+</div>
+
+<div class="btn-row">
+  <div class="btn-outline">Thêm giỏ hàng</div>
+  <div class="btn-fill">Mua ngay</div>
+</div>
+
+</body>
+</html>

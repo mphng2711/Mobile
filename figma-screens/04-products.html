@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390">
+<title>PurePaw — Products</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; min-height: 844px; background: #FFF9F0; font-family: 'Roboto', sans-serif; color: #1C1C1C; }
+  .topbar { padding: 16px 20px 12px; background: #FFF9F0; border-bottom: 0.5px solid rgba(0,0,0,0.08); }
+  .topbar-title { font-size: 18px; font-weight: 700; margin-bottom: 12px; }
+  .searchbar { display: flex; align-items: center; background: white; border-radius: 24px; border: 0.5px solid #e0e0e0; padding: 10px 16px; gap: 10px; }
+  .searchbar span { font-size: 13px; color: #999; flex: 1; }
+  .filters { padding: 12px 20px; display: flex; gap: 8px; overflow-x: auto; }
+  .filters::-webkit-scrollbar { display: none; }
+  .chip { font-size: 12px; padding: 6px 14px; border-radius: 22px; white-space: nowrap; font-weight: 500; cursor: pointer; }
+  .chip-on { background: #FFB606; color: #1C1C1C; }
+  .chip-off { background: white; color: #666; border: 0.5px solid #e0e0e0; }
+  .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding: 0 20px 100px; }
+  .product-card { background: white; border-radius: 16px; border: 0.5px solid #e8e8e8; overflow: hidden; }
+  .product-img { background: #f5f5f5; height: 120px; display: flex; align-items: center; justify-content: center; position: relative; }
+  .product-fav { position: absolute; top: 8px; right: 8px; width: 28px; height: 28px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; border: 0.5px solid #e8e8e8; }
+  .product-info { padding: 12px; }
+  .product-name { font-size: 12px; font-weight: 700; color: #1C1C1C; margin-bottom: 3px; line-height: 1.3; }
+  .product-sub { font-size: 11px; color: #999; margin-bottom: 8px; }
+  .product-rating { display: flex; align-items: center; gap: 4px; margin-bottom: 8px; }
+  .product-row { display: flex; justify-content: space-between; align-items: center; }
+  .product-price { font-size: 14px; font-weight: 700; color: #FFB606; }
+  .add-btn { width: 28px; height: 28px; background: #FFB606; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .bottom-nav { position: fixed; bottom: 0; left: 0; width: 390px; background: white; border-top: 0.5px solid #e8e8e8; display: flex; padding: 10px 0 16px; }
+  .nav-item { flex: 1; text-align: center; }
+  .nav-label { font-size: 10px; margin-top: 3px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-title">Sản phẩm</div>
+  <div class="searchbar">
+    <i class="ti ti-search" style="font-size:16px; color:#999;"></i>
+    <span>Tìm sản phẩm...</span>
+    <i class="ti ti-adjustments-horizontal" style="font-size:16px; color:#999;"></i>
+  </div>
+</div>
+
+<div class="filters">
+  <span class="chip chip-on">Tất cả</span>
+  <span class="chip chip-off">Cho chó</span>
+  <span class="chip chip-off">Cho mèo</span>
+  <span class="chip chip-off">Phụ kiện</span>
+  <span class="chip chip-off">Spa</span>
+  <span class="chip chip-off">Thức ăn</span>
+</div>
+
+<div class="products-grid">
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-bone" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#ccc;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Royal Canin Medium Adult</div>
+      <div class="product-sub">Thức ăn · 2kg</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.8 (96)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">350.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-droplet" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#FFB606;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Dầu gội PawClean</div>
+      <div class="product-sub">Chăm sóc · 250ml</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.5 (42)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">120.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-bed" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#ccc;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Ổ nằm êm ái Premium</div>
+      <div class="product-sub">Phụ kiện · Size M</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.7 (28)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">199.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-vaccine-bottle" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#ccc;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Vitamin tổng hợp</div>
+      <div class="product-sub">Sức khoẻ · 60 viên</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.6 (55)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">85.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-collar" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#ccc;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Vòng cổ da thật</div>
+      <div class="product-sub">Phụ kiện · Size S/M/L</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.4 (17)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">145.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="product-img">
+      <i class="ti ti-ball" style="font-size:52px; color:#ddd;"></i>
+      <div class="product-fav"><i class="ti ti-heart" style="font-size:14px; color:#ccc;"></i></div>
+    </div>
+    <div class="product-info">
+      <div class="product-name">Bộ đồ chơi cho mèo</div>
+      <div class="product-sub">Đồ chơi · Combo 5 món</div>
+      <div class="product-rating">
+        <i class="ti ti-star" style="font-size:11px; color:#FFB606;"></i>
+        <span style="font-size:11px; color:#999;">4.9 (73)</span>
+      </div>
+      <div class="product-row">
+        <span class="product-price">65.000đ</span>
+        <div class="add-btn"><i class="ti ti-plus" style="font-size:14px; color:#1C1C1C;"></i></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="bottom-nav">
+  <div class="nav-item">
+    <i class="ti ti-home" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Trang chủ</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-grid" style="font-size:24px; color:#FFB606;"></i>
+    <div class="nav-label" style="color:#FFB606; font-weight:700;">Sản phẩm</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-shopping-cart" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Giỏ hàng</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-user" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Tôi</div>
+  </div>
+</div>
+
+</body>
+</html>

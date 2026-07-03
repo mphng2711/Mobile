@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390">
+<title>PurePaw — Login</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; min-height: 844px; font-family: 'Roboto', sans-serif; background: rgba(28,28,28,0.6); display: flex; align-items: center; justify-content: center; padding: 30px 24px; }
+  .modal { background: white; border-radius: 24px; padding: 32px 24px 28px; width: 100%; }
+  .logo-wrap { text-align: center; margin-bottom: 22px; }
+  .logo-circle { width: 60px; height: 60px; background: #FFB606; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; }
+  .modal-title { font-size: 18px; font-weight: 700; color: #1C1C1C; }
+  .modal-sub { font-size: 12px; color: #999; margin-top: 4px; }
+  .field { margin-bottom: 14px; }
+  .field label { font-size: 12px; color: #666; display: block; margin-bottom: 6px; font-weight: 500; }
+  .input-row { display: flex; align-items: center; border: 0.5px solid #e0e0e0; border-radius: 12px; padding: 11px 14px; gap: 10px; background: #FFF9F0; }
+  .input-row.focused { border: 1.5px solid #FFB606; }
+  .input-row span { font-size: 13px; color: #1C1C1C; flex: 1; }
+  .forgot { text-align: right; font-size: 12px; color: #FFB606; font-weight: 500; margin-bottom: 18px; }
+  .btn-primary { width: 100%; background: #FFB606; border: none; border-radius: 24px; padding: 14px; font-size: 14px; font-weight: 700; color: #1C1C1C; cursor: pointer; margin-bottom: 14px; }
+  .divider { display: flex; align-items: center; gap: 10px; margin-bottom: 14px; }
+  .divider-line { flex: 1; height: 0.5px; background: #e8e8e8; }
+  .divider-text { font-size: 12px; color: #999; }
+  .btn-google { width: 100%; background: white; border: 0.5px solid #e0e0e0; border-radius: 24px; padding: 12px; font-size: 13px; color: #1C1C1C; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 10px; margin-bottom: 20px; }
+  .register-text { text-align: center; font-size: 12px; color: #999; }
+  .register-text span { color: #FFB606; font-weight: 700; }
+</style>
+</head>
+<body>
+
+<div class="modal">
+  <div class="logo-wrap">
+    <div class="logo-circle">
+      <i class="ti ti-paw" style="font-size:30px; color:#1C1C1C;"></i>
+    </div>
+    <div class="modal-title">Đăng nhập</div>
+    <div class="modal-sub">Chào mừng bạn trở lại PurePaw!</div>
+  </div>
+
+  <div class="field">
+    <label>Email</label>
+    <div class="input-row">
+      <i class="ti ti-mail" style="font-size:18px; color:#999;"></i>
+      <span style="color:#999;">user@purepaw.vn</span>
+    </div>
+  </div>
+
+  <div class="field">
+    <label>Mật khẩu</label>
+    <div class="input-row focused">
+      <i class="ti ti-lock" style="font-size:18px; color:#FFB606;"></i>
+      <span>••••••••</span>
+      <i class="ti ti-eye" style="font-size:18px; color:#999;"></i>
+    </div>
+  </div>
+
+  <div class="forgot">Quên mật khẩu?</div>
+
+  <button class="btn-primary">Đăng nhập</button>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+    <span class="divider-text">hoặc</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <button class="btn-google">
+    <i class="ti ti-brand-google" style="font-size:18px; color:#EA4335;"></i>
+    Đăng nhập với Google
+  </button>
+
+  <div class="register-text">
+    Chưa có tài khoản? <span>Đăng ký ngay</span>
+  </div>
+</div>
+
+</body>
+</html>

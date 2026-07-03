@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390">
+<title>PurePaw — Search</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; min-height: 844px; background: #FFF9F0; font-family: 'Roboto', sans-serif; color: #1C1C1C; }
+  .topbar { padding: 14px 20px 12px; background: white; border-bottom: 0.5px solid #f0f0f0; display: flex; align-items: center; gap: 10px; }
+  .searchbar { flex: 1; display: flex; align-items: center; background: #FFF9F0; border-radius: 24px; border: 2px solid #FFB606; padding: 10px 16px; gap: 10px; }
+  .searchbar input-mock { font-size: 13px; color: #1C1C1C; flex: 1; }
+  .cancel-btn { font-size: 13px; color: #FFB606; font-weight: 700; white-space: nowrap; }
+  .section { padding: 16px 20px 8px; }
+  .section-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .section-title { font-size: 14px; font-weight: 700; }
+  .section-clear { font-size: 12px; color: #FFB606; font-weight: 500; }
+  .history-list { display: flex; flex-direction: column; gap: 0; background: white; border-radius: 14px; border: 0.5px solid #e8e8e8; overflow: hidden; margin-bottom: 6px; }
+  .history-row { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-bottom: 0.5px solid #f5f5f5; }
+  .history-row:last-child { border-bottom: none; }
+  .history-text { font-size: 13px; color: #444; flex: 1; }
+  .chips-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
+  .chip { font-size: 12px; padding: 6px 14px; border-radius: 22px; font-weight: 500; }
+  .chip-off { background: white; color: #666; border: 0.5px solid #e0e0e0; }
+  .results-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+  .results-count { font-size: 13px; color: #666; }
+  .results-count span { color: #FFB606; font-weight: 700; }
+  .sort-btn { display: flex; align-items: center; gap: 4px; font-size: 12px; color: #666; }
+  .products-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .product-card { background: white; border-radius: 14px; border: 0.5px solid #e8e8e8; overflow: hidden; }
+  .product-img { background: #f5f5f5; height: 100px; display: flex; align-items: center; justify-content: center; position: relative; }
+  .product-badge { position: absolute; top: 8px; left: 8px; background: #FFB606; color: #1C1C1C; font-size: 10px; font-weight: 700; padding: 2px 7px; border-radius: 8px; }
+  .product-info { padding: 10px; }
+  .product-name { font-size: 12px; font-weight: 700; margin-bottom: 2px; line-height: 1.3; }
+  .product-sub { font-size: 11px; color: #999; margin-bottom: 6px; }
+  .product-row { display: flex; justify-content: space-between; align-items: center; }
+  .product-price { font-size: 13px; font-weight: 700; color: #FFB606; }
+  .add-btn { width: 26px; height: 26px; background: #FFB606; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .bottom-nav { position: fixed; bottom: 0; left: 0; width: 390px; background: white; border-top: 0.5px solid #e8e8e8; display: flex; padding: 10px 0 16px; }
+  .nav-item { flex: 1; text-align: center; }
+  .nav-label { font-size: 10px; margin-top: 3px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="searchbar">
+    <i class="ti ti-search" style="font-size:16px; color:#FFB606;"></i>
+    <span style="font-size:13px; color:#1C1C1C; flex:1;">thức ăn cho chó</span>
+    <i class="ti ti-x" style="font-size:16px; color:#999;"></i>
+  </div>
+  <div class="cancel-btn">Huỷ</div>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Tìm kiếm gần đây</span>
+    <span class="section-clear">Xoá tất cả</span>
+  </div>
+  <div class="history-list">
+    <div class="history-row">
+      <i class="ti ti-clock" style="font-size:16px; color:#ccc;"></i>
+      <span class="history-text">thức ăn mèo whiskas</span>
+      <i class="ti ti-x" style="font-size:14px; color:#ccc;"></i>
+    </div>
+    <div class="history-row">
+      <i class="ti ti-clock" style="font-size:16px; color:#ccc;"></i>
+      <span class="history-text">lược chải lông chó</span>
+      <i class="ti ti-x" style="font-size:14px; color:#ccc;"></i>
+    </div>
+    <div class="history-row">
+      <i class="ti ti-clock" style="font-size:16px; color:#ccc;"></i>
+      <span class="history-text">vòng cổ da thật</span>
+      <i class="ti ti-x" style="font-size:14px; color:#ccc;"></i>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-header">
+    <span class="section-title">Gợi ý tìm kiếm</span>
+  </div>
+  <div class="chips-row">
+    <span class="chip chip-off"><i class="ti ti-trending-up" style="font-size:11px;"></i> Royal Canin</span>
+    <span class="chip chip-off"><i class="ti ti-trending-up" style="font-size:11px;"></i> Pedigree</span>
+    <span class="chip chip-off">Thức ăn ướt</span>
+    <span class="chip chip-off">Hạt khô</span>
+    <span class="chip chip-off">Vitamin chó</span>
+  </div>
+</div>
+
+<div class="section">
+  <div class="results-header">
+    <span class="results-count">Kết quả: <span>24 sản phẩm</span></span>
+    <div class="sort-btn">
+      <i class="ti ti-arrows-sort" style="font-size:14px;"></i>
+      Sắp xếp
+    </div>
+  </div>
+
+  <div class="products-grid">
+    <div class="product-card">
+      <div class="product-img">
+        <i class="ti ti-bone" style="font-size:44px; color:#ddd;"></i>
+        <div class="product-badge">-22%</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Royal Canin Mini</div>
+        <div class="product-sub">Chó nhỏ · 1kg</div>
+        <div class="product-row">
+          <span class="product-price">250.000đ</span>
+          <div class="add-btn"><i class="ti ti-plus" style="font-size:13px; color:#1C1C1C;"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <i class="ti ti-meat" style="font-size:44px; color:#ddd;"></i>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Pedigree Adult</div>
+        <div class="product-sub">Chó lớn · 3kg</div>
+        <div class="product-row">
+          <span class="product-price">180.000đ</span>
+          <div class="add-btn"><i class="ti ti-plus" style="font-size:13px; color:#1C1C1C;"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <i class="ti ti-soup" style="font-size:44px; color:#ddd;"></i>
+        <div class="product-badge">Mới</div>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Pate Ganador</div>
+        <div class="product-sub">Thức ăn ướt · 400g</div>
+        <div class="product-row">
+          <span class="product-price">45.000đ</span>
+          <div class="add-btn"><i class="ti ti-plus" style="font-size:13px; color:#1C1C1C;"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card">
+      <div class="product-img">
+        <i class="ti ti-package" style="font-size:44px; color:#ddd;"></i>
+      </div>
+      <div class="product-info">
+        <div class="product-name">Hill's Science Diet</div>
+        <div class="product-sub">Chó già · 2kg</div>
+        <div class="product-row">
+          <span class="product-price">420.000đ</span>
+          <div class="add-btn"><i class="ti ti-plus" style="font-size:13px; color:#1C1C1C;"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div style="height:80px;"></div>
+
+<div class="bottom-nav">
+  <div class="nav-item">
+    <i class="ti ti-home" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Trang chủ</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-grid" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Sản phẩm</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-shopping-cart" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Giỏ hàng</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-user" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Tôi</div>
+  </div>
+</div>
+
+</body>
+</html>

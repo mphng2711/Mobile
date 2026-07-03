@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=390">
+<title>PurePaw — Profile</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 390px; min-height: 844px; background: #FFF9F0; font-family: 'Roboto', sans-serif; color: #1C1C1C; }
+  .header { background: #FFB606; padding: 16px 20px 52px; }
+  .header-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+  .header-title { font-size: 16px; font-weight: 700; }
+  .avatar-row { display: flex; align-items: center; gap: 14px; }
+  .avatar { width: 64px; height: 64px; border-radius: 50%; background: #1C1C1C; display: flex; align-items: center; justify-content: center; border: 3px solid white; flex-shrink: 0; }
+  .avatar span { font-size: 22px; font-weight: 700; color: #FFB606; }
+  .user-name { font-size: 18px; font-weight: 700; color: #1C1C1C; }
+  .user-email { font-size: 12px; color: rgba(28,28,28,0.65); margin-top: 3px; }
+  .stats-card { background: white; margin: -28px 20px 16px; border-radius: 16px; padding: 18px; border: 0.5px solid #e8e8e8; display: flex; box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
+  .stat { flex: 1; text-align: center; }
+  .stat:not(:last-child) { border-right: 0.5px solid #e8e8e8; }
+  .stat-num { font-size: 22px; font-weight: 700; color: #FFB606; }
+  .stat-lbl { font-size: 11px; color: #999; margin-top: 3px; }
+  .menu-card { background: white; margin: 0 20px 14px; border-radius: 16px; border: 0.5px solid #e8e8e8; overflow: hidden; }
+  .menu-row { padding: 14px 16px; display: flex; align-items: center; gap: 12px; border-bottom: 0.5px solid #f0f0f0; }
+  .menu-row:last-child { border-bottom: none; }
+  .menu-icon { width: 36px; height: 36px; border-radius: 10px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .menu-label { font-size: 14px; flex: 1; }
+  .badge { background: #FFB606; color: #1C1C1C; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 12px; margin-right: 6px; }
+  .bottom-nav { position: fixed; bottom: 0; left: 0; width: 390px; background: white; border-top: 0.5px solid #e8e8e8; display: flex; padding: 10px 0 16px; }
+  .nav-item { flex: 1; text-align: center; }
+  .nav-label { font-size: 10px; margin-top: 3px; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="header-top">
+    <div class="header-title">Tài khoản</div>
+    <i class="ti ti-settings" style="font-size:22px;"></i>
+  </div>
+  <div class="avatar-row">
+    <div class="avatar"><span>MP</span></div>
+    <div>
+      <div class="user-name">Minh Phương</div>
+      <div class="user-email">user@purepaw.vn</div>
+    </div>
+  </div>
+</div>
+
+<div class="stats-card">
+  <div class="stat">
+    <div class="stat-num">12</div>
+    <div class="stat-lbl">Đơn hàng</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">5</div>
+    <div class="stat-lbl">Đánh giá</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">3</div>
+    <div class="stat-lbl">Coupon</div>
+  </div>
+</div>
+
+<div class="menu-card">
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(255,182,6,0.15);">
+      <i class="ti ti-package" style="font-size:18px; color:#FFB606;"></i>
+    </div>
+    <span class="menu-label">Đơn hàng của tôi</span>
+    <i class="ti ti-chevron-right" style="font-size:18px; color:#ccc;"></i>
+  </div>
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(255,182,6,0.15);">
+      <i class="ti ti-map-pin" style="font-size:18px; color:#FFB606;"></i>
+    </div>
+    <span class="menu-label">Địa chỉ giao hàng</span>
+    <i class="ti ti-chevron-right" style="font-size:18px; color:#ccc;"></i>
+  </div>
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(255,182,6,0.15);">
+      <i class="ti ti-scissors" style="font-size:18px; color:#FFB606;"></i>
+    </div>
+    <span class="menu-label">Đặt lịch spa & grooming</span>
+    <i class="ti ti-chevron-right" style="font-size:18px; color:#ccc;"></i>
+  </div>
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(255,182,6,0.15);">
+      <i class="ti ti-ticket" style="font-size:18px; color:#FFB606;"></i>
+    </div>
+    <span class="menu-label">Mã giảm giá</span>
+    <span class="badge">3</span>
+    <i class="ti ti-chevron-right" style="font-size:18px; color:#ccc;"></i>
+  </div>
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(255,182,6,0.15);">
+      <i class="ti ti-lock" style="font-size:18px; color:#FFB606;"></i>
+    </div>
+    <span class="menu-label">Đổi mật khẩu</span>
+    <i class="ti ti-chevron-right" style="font-size:18px; color:#ccc;"></i>
+  </div>
+  <div class="menu-row">
+    <div class="menu-icon" style="background:rgba(231,76,60,0.1);">
+      <i class="ti ti-logout" style="font-size:18px; color:#e74c3c;"></i>
+    </div>
+    <span class="menu-label" style="color:#e74c3c;">Đăng xuất</span>
+  </div>
+</div>
+
+<div style="height:80px;"></div>
+
+<div class="bottom-nav">
+  <div class="nav-item">
+    <i class="ti ti-home" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Trang chủ</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-grid" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Sản phẩm</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-shopping-cart" style="font-size:24px; color:#999;"></i>
+    <div class="nav-label" style="color:#999;">Giỏ hàng</div>
+  </div>
+  <div class="nav-item">
+    <i class="ti ti-user" style="font-size:24px; color:#FFB606;"></i>
+    <div class="nav-label" style="color:#FFB606; font-weight:700;">Tôi</div>
+  </div>
+</div>
+
+</body>
+</html>

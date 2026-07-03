@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Admin\\\\Downloads\\\\MPhuongApp\" -Force)",
+      "Bash(Select-Object Name, PSIsContainer)",
+      "Bash(Format-Table -AutoSize)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\Admin\\\\Downloads\\\\MPhuongApp\" -Recurse -Force)",
+      "Bash(Select-Object FullName)",
+      "Bash(gh repo *)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "mcp__visualize__read_me",
+      "mcp__visualize__show_widget",
+      "WebFetch(domain:raovat.tuoitre.vn)",
+      "Skill(run)",
+      "Skill(run:*)",
+      "Bash(adb devices *)",
+      "PowerShell(adb devices 2>&1)",
+      "Bash(JAVA_HOME=\"C:/Program Files/Android/Android Studio/jbr\" ./gradlew assembleDebug)",
+      "Bash(JAVA_HOME='C:/Program Files/Android/Android Studio/jbr' ANDROID_HOME='C:\\\\Users\\\\Admin/AppData/Local/Android/Sdk' ./gradlew installDebug)",
+      "Bash('C:\\\\Users\\\\Admin/AppData/Local/Android/Sdk/platform-tools/adb' shell *)",
+      "Bash(JAVA_HOME=\"C:/Program Files/Android/Android Studio/jbr\" ./gradlew installDebug)"
+    ]
+  }
+}
